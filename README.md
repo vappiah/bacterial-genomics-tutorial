@@ -26,7 +26,7 @@ conda config --add channels defaults
 git clone https://github.com/vappiah/bacterial-genomics-tutorial.git
 ```
 
-### Change directory to the dowloaded folder
+### Change directory to the downloaded folder
 
 ```
 cd bacterial-genomics-tutorial
